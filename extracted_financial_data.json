@@ -1,0 +1,216 @@
+{
+  "company_name": "Extracted from PDF",
+  "year": 2024,
+  "quarter": 4,
+  "balance_sheet": {
+    "short_term_assets": {
+      "cash_and_equivalents": {
+        "cash": null,
+        "cash_equivalents": null,
+        "total": null
+      },
+      "short_term_financial_investments": {
+        "trading_securities": null,
+        "provision_for_trading_securities": null,
+        "held_to_maturity_investments": null,
+        "total": null
+      },
+      "short_term_receivables": {
+        "trade_accounts_receivable": null,
+        "prepayments_to_suppliers": null,
+        "inter_company_receivables": null,
+        "construction_contract_receivables": null,
+        "short_term_loans_receivable": null,
+        "other_short_term_receivables": null,
+        "provision_for_doubtful_debts": null,
+        "assets_awaiting_resolution": null,
+        "total": null
+      },
+      "inventory": {
+        "inventory": null,
+        "provision_for_decline_in_value": null,
+        "total": null
+      },
+      "other_short_term_assets": {
+        "short_term_prepaid_expenses": null,
+        "vat_deductible": null,
+        "taxes_and_other_receivables_from_state": null,
+        "repo_transactions": null,
+        "other_assets": null,
+        "total": null
+      },
+      "total": null
+    },
+    "long_term_assets": {
+      "long_term_receivables": {
+        "trade_accounts_receivable": null,
+        "prepayments_to_suppliers": null,
+        "capital_at_subsidiaries": null,
+        "inter_company_receivables": null,
+        "long_term_loans_receivable": null,
+        "other_long_term_receivables": null,
+        "provision_for_doubtful_debts": null,
+        "total": null
+      },
+      "fixed_assets": {
+        "tangible_fixed_assets": null,
+        "finance_lease_fixed_assets": null,
+        "intangible_fixed_assets": null,
+        "total": null
+      },
+      "investment_properties": null,
+      "long_term_assets_in_progress": {
+        "long_term_production_costs": null,
+        "construction_in_progress": null,
+        "total": null
+      },
+      "long_term_investments": {
+        "investment_in_subsidiaries": null,
+        "investment_in_associates_joint_ventures": null,
+        "equity_investments_in_other_entities": null,
+        "provision_for_long_term_investments": null,
+        "held_to_maturity_investments": null,
+        "total": null
+      },
+      "other_long_term_assets": {
+        "long_term_prepaid_expenses": null,
+        "deferred_tax_assets": null,
+        "long_term_equipment_supplies": null,
+        "other_assets": null,
+        "total": null
+      },
+      "total": null
+    },
+    "total_assets": null,
+    "liabilities": {
+      "short_term_liabilities": {
+        "trade_accounts_payable": null,
+        "advances_from_customers": null,
+        "taxes_and_other_payables_to_state": null,
+        "payables_to_employees": null,
+        "short_term_accrued_expenses": null,
+        "inter_company_payables": null,
+        "construction_contract_payables": null,
+        "short_term_unearned_revenue": null,
+        "other_short_term_payables": null,
+        "short_term_borrowings_and_leases": null,
+        "short_term_provisions": null,
+        "bonus_and_welfare_fund": null,
+        "price_stabilization_fund": null,
+        "repo_transactions_gov_bonds": null,
+        "total": null
+      },
+      "long_term_liabilities": {
+        "trade_accounts_payable": null,
+        "advances_from_customers": null,
+        "long_term_accrued_expenses": null,
+        "inter_company_capital_payables": null,
+        "inter_company_payables": null,
+        "long_term_unearned_revenue": null,
+        "other_long_term_payables": null,
+        "long_term_borrowings_and_leases": null,
+        "convertible_bonds": null,
+        "preference_shares": null,
+        "deferred_tax_liabilities": null,
+        "long_term_provisions": null,
+        "science_and_tech_dev_fund": null,
+        "total": null
+      },
+      "total": null
+    },
+    "equity": {
+      "owners_equity": {
+        "contributed_capital": null,
+        "share_premium": null,
+        "convertible_bond_option": null,
+        "other_capital": null,
+        "treasury_shares": null,
+        "asset_revaluation_difference": null,
+        "foreign_exchange_difference": null,
+        "investment_and_development_fund": null,
+        "enterprise_arrangement_support_fund": null,
+        "other_equity_funds": null,
+        "retained_earnings": null,
+        "capital_construction_investment_fund": null,
+        "total": null
+      },
+      "other_funds_and_sources": {
+        "operating_funds": null,
+        "funds_used_for_fixed_assets": null,
+        "total": null
+      },
+      "total": null
+    },
+    "total_liabilities_and_equity": null
+  },
+  "income_statement": {
+    "revenue": 1.23,
+    "revenue_deductions": 1.23,
+    "net_revenue": null,
+    "cost_of_sales": null,
+    "gross_profit": null,
+    "financial_income": null,
+    "financial_expenses": null,
+    "interest_expenses": null,
+    "associates_joint_ventures_profit": null,
+    "selling_expenses": 1.23,
+    "general_admin_expenses": null,
+    "operating_profit": null,
+    "other_income": null,
+    "other_expenses": null,
+    "other_profit": null,
+    "accounting_profit_before_tax": null,
+    "corporate_income_tax_expense_current": null,
+    "corporate_income_tax_expense_deferred": null,
+    "net_profit_after_tax": null,
+    "net_profit_of_parent": null,
+    "net_profit_of_non_controlling_interest": null,
+    "basic_eps": null,
+    "diluted_eps": null
+  },
+  "cash_flow_statement": {
+    "operating_activities": {
+      "method": "indirect",
+      "profit_before_tax": null,
+      "adjustments_for_depreciation_amortization": null,
+      "adjustments_for_provisions": null,
+      "adjustments_for_forex_gains_losses": null,
+      "adjustments_for_investment_gains_losses": null,
+      "adjustments_for_interest_expense": null,
+      "operating_profit_before_wc_changes": null,
+      "change_in_receivables": null,
+      "change_in_inventories": null,
+      "change_in_payables": null,
+      "change_in_prepaid_expenses": null,
+      "change_in_trading_securities": null,
+      "interest_paid": null,
+      "income_tax_paid": null,
+      "other_cash_receipts": null,
+      "other_cash_payments": null,
+      "net_cash_flow": null
+    },
+    "investing_activities": {
+      "purchase_fixed_assets": 1.23,
+      "proceeds_from_sale_fixed_assets": null,
+      "loans_to_other_entities": null,
+      "collection_of_loans": null,
+      "investment_in_other_entities": null,
+      "proceeds_from_investment_divestment": null,
+      "interest_and_dividends_received": null,
+      "net_cash_flow": null
+    },
+    "financing_activities": {
+      "proceeds_from_issuing_shares": null,
+      "repayment_of_contributed_capital": null,
+      "proceeds_from_borrowing": null,
+      "repayment_of_principal": 1.23,
+      "repayment_of_finance_lease": null,
+      "dividends_paid": null,
+      "net_cash_flow": null
+    },
+    "net_cash_flow_in_period": 1.23,
+    "cash_at_beginning": 1.23,
+    "effect_of_exchange_rate": 1.23,
+    "cash_at_end": 1.23
+  }
+}
