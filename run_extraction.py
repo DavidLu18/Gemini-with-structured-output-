@@ -131,32 +131,32 @@ def extract_balance_sheet(text: str) -> BalanceSheet | None:
     )
     
     prompt = f"""
-    Bạn là một chuyên gia kế toán. Hãy trích xuất các số liệu TỔNG HỢP từ BẢNG CÂN ĐỐI KẾ TOÁN trong văn bản báo cáo tài chính dưới đây.
-    
-    Trích xuất các chỉ số sau (nếu có):
-    - Tổng tài sản (total_assets)
-    - Tổng tài sản ngắn hạn (total_short_term_assets)
-    - Tổng tài sản dài hạn (total_long_term_assets)
-    - Tổng nợ phải trả (total_liabilities)
-    - Nợ ngắn hạn (total_short_term_liabilities)
-    - Nợ dài hạn (total_long_term_liabilities)
-    - Tổng vốn chủ sở hữu (total_equity)
-    - Tiền và tương đương tiền (cash_and_equivalents_total)
-    - Đầu tư tài chính ngắn hạn (short_term_investments_total)
-    - Phải thu ngắn hạn (short_term_receivables_total)
-    - Hàng tồn kho (inventory_total)
-    - Tài sản cố định (fixed_assets_total)
-    - Đầu tư tài chính dài hạn (long_term_investments_total)
-    - Vay ngắn hạn (short_term_borrowings)
-    - Vay dài hạn (long_term_borrowings)
-    - Vốn góp của chủ sở hữu (contributed_capital)
-    - Lợi nhuận chưa phân phối (retained_earnings)
-    
-    Các số tiền phải là dạng số (number), không phải chuỗi (string).
-    Nếu không tìm thấy thông tin, để giá trị là null.
-    Chỉ trả về JSON object, không giải thích gì thêm.
-    
-    Văn bản báo cáo tài chính:
+    You are an accounting professional. Extract the SUMMARY figures from the BALANCE SHEET in the financial statement text below.
+
+    Extract the following indicators (if available):
+    - Total assets (total_assets)
+    - Total short-term assets (total_short_term_assets)
+    - Total long-term assets (total_long_term_assets)
+    - Total liabilities (total_liabilities)
+    - Short-term debt (total_short_term_liabilities)
+    - Long-term debt (total_long_term_liabilities)
+    - Total equity (total_equity)
+    - Cash and cash equivalents (cash_and_equivalents_total)
+    - Short-term investments (short_term_investments_total)
+    - Short-term receivables (short_term_receivables_total)
+    - Inventory (inventory_total)
+    - Fixed assets (fixed_assets_total)
+    - Long-term investments (long_term_investments_total)
+    - Short-term borrowings (short_term_borrowings)
+    - Long-term borrowings (long_term_borrowings)
+    - Contributed_capital
+    - Retained_earnings
+
+    Amounts must be numbers, not strings.
+    If no information is found, leave the value as null.
+    Returns only JSON objects, no further explanation.
+
+    Financial report text:
     ---
     {text[:15000]}
     ---
@@ -262,22 +262,22 @@ def extract_income_statement(text: str) -> IncomeStatement | None:
     )
     
     prompt = f"""
-    Bạn là một chuyên gia kế toán. Hãy trích xuất thông tin BÁO CÁO KẾT QUẢ HOẠT ĐỘNG KINH DOANH từ văn bản báo cáo tài chính dưới đây.
-    
-    Tập trung vào:
-    - Doanh thu bán hàng và cung cấp dịch vụ
-    - Giá vốn hàng bán
-    - Lợi nhuận gộp
-    - Chi phí tài chính, chi phí bán hàng, chi phí quản lý
-    - Lợi nhuận thuần từ hoạt động kinh doanh
-    - Lợi nhuận trước và sau thuế
-    - EPS (Lãi trên cổ phiếu)
-    
-    Các số tiền phải là dạng số (number), không phải chuỗi (string).
-    Nếu không tìm thấy thông tin cho một trường nào đó, hãy để giá trị là null.
-    Chỉ trả về đối tượng JSON theo schema, không giải thích gì thêm.
-    
-    Văn bản báo cáo tài chính:
+    You are an accounting expert. Extract the BUSINESS RESULTS REPORT information from the financial report below.
+
+    Focus on:
+    - Sales and service revenue
+    - Cost of goods sold
+    - Gross profit
+    - Financial expenses, selling expenses, administrative expenses
+    - Net operating profit
+    - Profit before and after tax
+    - EPS (Earnings per share)
+
+    Amounts must be numbers, not strings.
+    If no information is found for a field, leave the value as null.
+    Return only the JSON object according to the schema, no further explanation.
+
+    Financial report text:
     ---
     {text[:15000]}
     ---
@@ -322,20 +322,20 @@ def extract_cash_flow_statement(text: str) -> CashFlowStatement | None:
     )
     
     prompt = f"""
-    Bạn là một chuyên gia kế toán. Hãy trích xuất thông tin BÁO CÁO LƯU CHUYỂN TIỀN TỆ từ văn bản báo cáo tài chính dưới đây.
-    
-    Tập trung vào:
-    - Lưu chuyển tiền từ hoạt động kinh doanh (phương pháp trực tiếp hoặc gián tiếp)
-    - Lưu chuyển tiền từ hoạt động đầu tư
-    - Lưu chuyển tiền từ hoạt động tài chính
-    - Lưu chuyển tiền thuần trong kỳ
-    - Tiền và tương đương tiền đầu kỳ/cuối kỳ
-    
-    Các số tiền phải là dạng số (number), không phải chuỗi (string).
-    Nếu không tìm thấy thông tin cho một trường nào đó, hãy để giá trị là null.
-    Chỉ trả về đối tượng JSON theo schema, không giải thích gì thêm.
-    
-    Văn bản báo cáo tài chính:
+    You are an accounting professional. Extract the CASH FLOW STATEMENT information from the financial statement below.
+
+    Focus on:
+    - Cash flows from operating activities (direct or indirect method)
+    - Cash flows from investing activities
+    - Cash flows from financing activities
+    - Net cash flows during the period
+    - Cash and cash equivalents at the beginning/end of the period
+
+    Amounts must be numbers, not strings.
+    If no information is found for a field, leave the value as null.
+    Returns only the JSON object according to the schema, no further explanation.
+
+    Financial statement text:
     ---
     {text[:15000]}
     ---
